@@ -30,14 +30,3 @@ The advanced version of Cargo Munim. Still made for people who cannot read: pict
 
 ## Development
 Edit `src/app.html`, then run `./build.sh` to regenerate `index.html`.
-
-## Team work (Jira-style)
-- **Sign in / sign up**: inside claude.ai you join with your Claude account (the artifact owner becomes admin; others need admin approval or an invite). On the desktop file, the first account becomes admin and others sign in with email + password (demo: `admin@demo.local` / `demo123`).
-- **My work**: today's tasks, overdue, up next, notifications (assigned to you, @mentions, comments, status changes).
-- **Board**: To Do → In Progress → In Review → Done, drag cards between columns, filter by person / type / priority, sprint progress.
-- **Backlog & sprints**: plan sprints, start / complete them (unfinished work moves to the next sprint).
-- **All issues**: searchable, sortable list.
-- **Issue detail**: editable title and description, checklist, comments with @mentions, history, assignee, priority, type, due date, sprint, story points, labels, linked shipment / invoice / party / item.
-- **Team**: members, roles (Admin / Manager / Member) and ERP access (Full / Accounts / Godown), join requests, daily plan (drag work onto a person), stand-up view.
-- Every shipment, invoice, party and item drawer lists its linked work items and has a "Create task" button.
-- Passwords on the desktop file are hashed but stored in this browser: it keeps honest people honest, it is not server security.
